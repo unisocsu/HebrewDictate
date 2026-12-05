@@ -1,5 +1,7 @@
 # HebrewDictate
 
+> **Project origin:** This repository is a fork of [HebrewDictate by @tsoolgee](https://github.com/tsoolgee/HebrewDictate). Many thanks to @tsoolgee for the original project.
+
 Hebrew voice typing for any text field on Windows, in the spirit of `Win+H`. Windows' built-in voice typing does not support Hebrew, so this fills the gap.
 
 Press a hotkey (or click a small floating mic button), speak Hebrew, and the text is typed into whatever window has focus, live, as you speak.
@@ -49,11 +51,13 @@ Details worth knowing:
 
 ## Install and use
 
-1. Download `HebrewDictate-win.zip` from the [Releases](../../releases) page and extract it anywhere (a stable folder such as `%LOCALAPPDATA%\HebrewDictate` works well).
-2. Run `HebrewDictate.exe`. A mic icon appears in the tray and a floating mic button on the screen.
+1. Download `HebrewDictate-win.zip` from the [Releases](../../releases) page and extract it to a temporary folder.
+2. Run `install.bat`. The installer copies the app to `%LOCALAPPDATA%\Programs\HebrewDictate`, adds a `HebrewDictate` value under `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, and launches the app.
 3. The first time, a small window asks for microphone access. Click **Allow**; it hides itself afterwards.
 4. Click into any text field, then press **Ctrl+Alt+D** or click the floating mic button. Speak. Press again to stop.
-5. Right-click the tray icon or the button for the menu, including **Start with Windows**.
+5. To disable automatic startup, run `uninstall.bat` from the installed folder. It removes the startup registry value; to remove the app completely, delete the `HebrewDictate` folder afterwards.
+
+Installation is per-user and does not require administrator privileges. You can also run the app manually without using the installer.
 
 The exe is unsigned, so Windows SmartScreen may warn on first run ("More info" → "Run anyway"). You can verify the download against `SHA256.txt` from the release, or build it yourself.
 
