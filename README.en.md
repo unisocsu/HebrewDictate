@@ -51,13 +51,14 @@ Details worth knowing:
 
 ## Install and use
 
-1. Download `HebrewDictate-win.zip` from the [Releases](../../releases) page and extract it to a temporary folder.
-2. Run `install.bat`. The installer copies the app to `%LOCALAPPDATA%\Programs\HebrewDictate`, adds a `HebrewDictate` value under `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, and launches the app.
-3. The first time, a small window asks for microphone access. Click **Allow**; it hides itself afterwards.
-4. Click into any text field, then press **Ctrl+Alt+D** or click the floating mic button. Speak. Press again to stop.
-5. To disable automatic startup, run `uninstall.bat` from the installed folder. It removes the startup registry value; to remove the app completely, delete the `HebrewDictate` folder afterwards.
+1. Download the single `HebrewDictate-Setup.exe` file from the [Releases](../../releases) page.
+2. Run the installer and follow the setup wizard. There is no ZIP to extract and no separate BAT file to run.
+3. Setup copies the app to `%LOCALAPPDATA%\Programs\HebrewDictate`, creates a Start Menu shortcut, and configures automatic startup when you sign in to Windows. You can also select a desktop shortcut.
+4. The app launches when setup finishes. The first time, a small window asks for microphone access. Click **Allow**; it hides itself afterwards.
+5. Click into any text field, then press **Ctrl+Alt+D** or click the floating mic button. Speak. Press again to stop.
+6. To remove the app, use Windows **Installed apps** / **Add or remove programs**, or the uninstall shortcut in the Start Menu. The uninstaller also removes automatic startup.
 
-Installation is per-user and does not require administrator privileges. You can also run the app manually without using the installer.
+Installation is per-user and does not require administrator privileges.
 
 The exe is unsigned, so Windows SmartScreen may warn on first run ("More info" → "Run anyway"). You can verify the download against `SHA256.txt` from the release, or build it yourself.
 
