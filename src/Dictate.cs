@@ -145,6 +145,14 @@ class DictateApp : Form
         widgetItem = new ToolStripMenuItem("הצג כפתור מיקרופון צף");
         widgetItem.Click += delegate { mic.Visible = !mic.Visible; SaveWidget(); };
         menu.Items.Add(widgetItem);
+        menu.Items.Add("אודות", null, delegate
+        {
+            MessageBox.Show(
+                "HebrewDictate — הקלדה קולית בעברית ל-Windows\\n\\n" +
+                "Based on software by tsoolgee — https://github.com/tsoolgee\\n\\n" +
+                "MIT License",
+                "אודות HebrewDictate", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        });
         menu.Opening += delegate { startupItem.Checked = AutostartEnabled(); widgetItem.Checked = mic.Visible; };
         menu.Items.Add("יציאה", null, delegate { ExitApp(); });
         tray = new NotifyIcon();
